@@ -1,4 +1,4 @@
-## Week 3 – Analogue and Digital Pins (27 October)
+## Week 3 – Learning Log
 
 ### What I Expected
 
